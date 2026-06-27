@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Feed</title>
+</head>
+<body>
+    <h1>HELLO FROM THE FEED!</h1>
+    <div th:each="post : ${posts}">
+        <p th:text="${post.author}"></p>
+        <p th:text="${post.content}"></p>
+    </div>
+</body>
+</html>
